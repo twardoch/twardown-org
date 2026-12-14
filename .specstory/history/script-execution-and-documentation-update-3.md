@@ -4,9 +4,9 @@
 
 _**User**_
 
-Run `sh ./02-check.sh`, then implement the @TODO.md instructions in priority order & fix what fails. The edit the @LOG.md to report on what you've done, then run `sh ./03-up.sh` fix & retry. Occasionally adjust @README.md to more accurately describe the project as it is, and update @TODO.md to just focus on the things TBD. DON’T FIX ANY MARKDOWN, it's not your job. Ignore any Markdown linting errors. 
+Run `sh ./02-check.sh`, then implement the @TODO.md instructions in priority order & fix what fails. The edit the @LOG.md to report on what you've done, then run `sh ./03-up.sh` fix & retry. Occasionally adjust @README.md to more accurately describe the project as it is, and update @TODO.md to just focus on the things TBD. DON’T FIX ANY MARKDOWN, it's not your job. Ignore any Markdown linting errors.
 
----
+______________________________________________________________________
 
 _**Assistant**_
 
@@ -1030,21 +1030,21 @@ A detailed project tree has been saved to tree.txt
 
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: TODO.md
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: src/twardown/core.py
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
           return el, m.start(0), m.end(0)
@@ -1087,9 +1087,9 @@ _****_
 + 
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
      - Implement remaining core Markdown features
@@ -1102,9 +1102,9 @@ _****_
   
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./03-up.sh
@@ -1132,9 +1132,9 @@ bmodule path 'twardown-py'
 
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 git -C twardown-py stash push -u -m 'Stashing changes to coverage.xml before submodule update'
@@ -1146,9 +1146,9 @@ age.xml before submodule update
 
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./03-up.sh
@@ -1247,27 +1247,27 @@ To https://github.com/twardoch/twardown-org.git
 
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: twardown-docs/LOG.md
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: twardown-docs/README.md
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: twardown-docs/.github/workflows/ci.yml
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
       - name: Lint Markdown
@@ -1280,9 +1280,9 @@ _****_
     links:
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
       
@@ -1292,9 +1292,9 @@ _****_
         with:
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./03-up.sh
@@ -1406,9 +1406,9 @@ adam@Hamlet twardown-org %
 
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./03-up.sh
@@ -1483,15 +1483,10 @@ To https://github.com/twardoch/twardown-docs.git
 
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
+______________________________________________________________________
 
-
----
-
-
-
----
-
+______________________________________________________________________

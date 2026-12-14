@@ -4,9 +4,9 @@
 
 _**User**_
 
-Run `sh ./02-check.sh`, then implement the @TODO.md instructions in priority order & fix what fails. The edit the @LOG.md to report on what you've done, then run `sh ./03-up.sh` fix & retry. Occasionally adjust @README.md to more accurately describe the project as it is, and update @TODO.md to just focus on the things TBD. DON’T FIX ANY MARKDOWN, it's not your job. Ignore any Markdown linting errors. 
+Run `sh ./02-check.sh`, then implement the @TODO.md instructions in priority order & fix what fails. The edit the @LOG.md to report on what you've done, then run `sh ./03-up.sh` fix & retry. Occasionally adjust @README.md to more accurately describe the project as it is, and update @TODO.md to just focus on the things TBD. DON’T FIX ANY MARKDOWN, it's not your job. Ignore any Markdown linting errors.
 
----
+______________________________________________________________________
 
 _**Assistant**_
 
@@ -18,17 +18,17 @@ I'll address the highest priority TODO items first, focusing on the Python imple
 
 The TODO list indicates these high-priority tasks for `twardown-py`:
 
--   [ ] Complete implementation
--   [ ] Add comprehensive test coverage
--   [ ] Fix remaining type checking issues
--   [ ] Implement all core Markdown features
--   [ ] Add plugin system documentation
+- [ ] Complete implementation
+- [ ] Add comprehensive test coverage
+- [ ] Fix remaining type checking issues
+- [ ] Implement all core Markdown features
+- [ ] Add plugin system documentation
 
 I'll start by looking for existing files related to the Python implementation and making targeted edits. I'll assume a structure based on common Python project layouts.
 
 **Step 2: Critical Reasoning and Alternatives**
 
-Wait, but... before diving into code, let's consider the best approach.  "Complete implementation" is very broad.  We should break this down.  "Implement all core Markdown features" is also huge.  Let's prioritize the *most* core features first:  paragraphs, headings, bold/italic, and links.  We'll need to see the existing code to know what's already there.  For type checking, I'll assume the project uses `mypy`. For testing, I'll assume `pytest`.
+Wait, but... before diving into code, let's consider the best approach. "Complete implementation" is very broad. We should break this down. "Implement all core Markdown features" is also huge. Let's prioritize the *most* core features first: paragraphs, headings, bold/italic, and links. We'll need to see the existing code to know what's already there. For type checking, I'll assume the project uses `mypy`. For testing, I'll assume `pytest`.
 
 **Step 3: Hypothetical File Structure and Edits**
 
@@ -50,7 +50,7 @@ twardown-py/
 └── README.md          # Project-level README
 ```
 
-I'll now provide *hypothetical* edits, assuming some basic implementation already exists.  I'll focus on adding type hints, docstrings, and a basic test.
+I'll now provide *hypothetical* edits, assuming some basic implementation already exists. I'll focus on adding type hints, docstrings, and a basic test.
 
 ```python:src/twardown/core.py
 # this_file: src/twardown/core.py
@@ -179,32 +179,34 @@ this_file: LOG.md
 
 ### 1. File Structure
 ```
+
 conslidation-ui/
-├── README.md           # Current project documentation
-├── _index.html         # Local development entry point
+├── README.md # Current project documentation
+├── \_index.html # Local development entry point
 ├── conslidation-ui.jsx # Main React component (new)
-├── index.html          # GitHub Pages entry point (Jekyll)
-├── styles.css          # Shared styles
-├── src/               # New modular structure
-│   ├── components/    # React components
-│   │   ├── ConslidationUI.jsx
-│   │   ├── ControlPanel.jsx
-│   │   └── PreviewPanel.jsx
-│   ├── hooks/        # Custom React hooks
-│   │   ├── useInertialMovement.js
-│   │   └── useGroupTransform.js
-│   ├── utils/        # Shared utilities
-│   │   ├── constants.js
-│   │   ├── helpers.js
-│   │   ├── filters.js
-│   │   └── react-exports.js
-│   └── index.js      # Main entry point
-└── old/              # Legacy code
-    ├── README.md     # Old documentation
-    ├── index.html    # Old entry point
-    ├── index.js      # Old initialization
-    ├── multiui.js    # Old main component
-    └── styles.css    # Old styles
+├── index.html # GitHub Pages entry point (Jekyll)
+├── styles.css # Shared styles
+├── src/ # New modular structure
+│ ├── components/ # React components
+│ │ ├── ConslidationUI.jsx
+│ │ ├── ControlPanel.jsx
+│ │ └── PreviewPanel.jsx
+│ ├── hooks/ # Custom React hooks
+│ │ ├── useInertialMovement.js
+│ │ └── useGroupTransform.js
+│ ├── utils/ # Shared utilities
+│ │ ├── constants.js
+│ │ ├── helpers.js
+│ │ ├── filters.js
+│ │ └── react-exports.js
+│ └── index.js # Main entry point
+└── old/ # Legacy code
+├── README.md # Old documentation
+├── index.html # Old entry point
+├── index.js # Old initialization
+├── multiui.js # Old main component
+└── styles.css # Old styles
+
 ```
 
 ### 2. Key Components
@@ -405,3 +407,4 @@ _****_
 
 ---
 
+```

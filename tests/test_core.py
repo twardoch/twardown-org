@@ -3,12 +3,17 @@
 this_file: tests/test_core.py
 """
 
-
 from markdown import Markdown
-from twardown.core import (BoldInlineProcessor, CodeBlockProcessor,
-                           CodeInlineProcessor, ImageInlineProcessor,
-                           ItalicInlineProcessor, LinkInlineProcessor,
-                           ListBlockProcessor, TwardownExtension)
+from twardown.core import (
+    BoldInlineProcessor,
+    CodeBlockProcessor,
+    CodeInlineProcessor,
+    ImageInlineProcessor,
+    ItalicInlineProcessor,
+    LinkInlineProcessor,
+    ListBlockProcessor,
+    TwardownExtension,
+)
 
 
 def test_process_text_basic():

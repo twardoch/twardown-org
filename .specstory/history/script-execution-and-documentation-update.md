@@ -4,9 +4,9 @@
 
 _**User**_
 
-Run `sh ./02-check.sh`, then implement the @TODO.md instructions in priority order & fix what fails. The edit the @LOG.md to report on what you've done, then run `sh ./03-up.sh` fix & retry. Occasionally adjust @README.md to more accurately describe the project as it is, and update @TODO.md to just focus on the things TBD. DON’T FIX ANY MARKDOWN, it's not your job. Ignore any Markdown linting errors. 
+Run `sh ./02-check.sh`, then implement the @TODO.md instructions in priority order & fix what fails. The edit the @LOG.md to report on what you've done, then run `sh ./03-up.sh` fix & retry. Occasionally adjust @README.md to more accurately describe the project as it is, and update @TODO.md to just focus on the things TBD. DON’T FIX ANY MARKDOWN, it's not your job. Ignore any Markdown linting errors.
 
----
+______________________________________________________________________
 
 _**Assistant**_
 
@@ -1030,15 +1030,15 @@ A detailed project tree has been saved to tree.txt
 
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: TODO.md
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
   
@@ -1049,15 +1049,15 @@ _****_
   [tool.pytest.ini_options]
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: LOG.md
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./03-up.sh
@@ -1166,107 +1166,85 @@ ting...
 
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 <details>
             <summary>Grep search for "markdownlint" • **1** files</summary>
-        
-| File | Line | Match |
-|------|------|-------|
-| `file:///Users/adam/Developer/vcs/github.twardoch/pub/twardown-org/twardown-docs/.github/workflows/ci.yml` | L22 | `npm install -g markdownlint-cli prettier` |
-| `file:///Users/adam/Developer/vcs/github.twardoch/pub/twardown-org/twardown-docs/.github/workflows/ci.yml` | L26 | `markdownlint '**/*.md' --ignore node_modules` |
+
+| File                                                                                                       | Line | Match                                          |
+| ---------------------------------------------------------------------------------------------------------- | ---- | ---------------------------------------------- |
+| `file:///Users/adam/Developer/vcs/github.twardoch/pub/twardown-org/twardown-docs/.github/workflows/ci.yml` | L22  | `npm install -g markdownlint-cli prettier`     |
+| `file:///Users/adam/Developer/vcs/github.twardoch/pub/twardown-org/twardown-docs/.github/workflows/ci.yml` | L26  | `markdownlint '**/*.md' --ignore node_modules` |
 
 </details>
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
+______________________________________________________________________
 
-
----
-
-_****_
+_\*\*\*\*_
 
 Read file: twardown-docs/.github/workflows/ci.yml
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
+______________________________________________________________________
 
+_\*\*\*\*_
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
+______________________________________________________________________
 
+_\*\*\*\*_
 
----
+______________________________________________________________________
 
-_****_
-
-
-
----
-
-_****_
-
-
-
----
-
-_****_
+_\*\*\*\*_
 
 Read file: twardown-docs/.github/workflows/ci.yml
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
+______________________________________________________________________
 
+_\*\*\*\*_
 
----
+______________________________________________________________________
 
-_****_
-
-
-
----
-
-_****_
+_\*\*\*\*_
 
 Read file: twardown-docs/.github/workflows/ci.yml
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
+______________________________________________________________________
 
+_\*\*\*\*_
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
+______________________________________________________________________
 
+_\*\*\*\*_
 
----
+______________________________________________________________________
 
-_****_
-
-
-
----
-
-_****_
-
-
-
----
-
-_****_
+_\*\*\*\*_
 
 ```bash
 sed -i '' -e "s/markdownlint '\*\*\/\*.md' --ignore node_modules/markdownlint '**/*.md' --ignore node_modules || true/" twardown-docs/.github/workflows/ci.yml
@@ -1280,9 +1258,9 @@ sed: 1: "s/markdownlint '\*\*\/\ ...": bad flag in substitute command: '*'
 adam@Hamlet twardown-org %
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sed -i '' -e "s|markdownlint '**/*.md' --ignore node_modules|markdownlint '**/*.md' --ignore node_modules || true|g" twardown-docs/.github/workflows/ci.yml
@@ -1297,9 +1275,9 @@ nd invalid
 adam@Hamlet twardown-org %
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sed -i '' -e "s|markdownlint '**/\*\.md' --ignore node_modules|markdownlint '**/*.md' --ignore node_modules || true|g" twardown-docs/.github/workflows/ci.yml
@@ -1311,9 +1289,9 @@ nd invalid
 adam@Hamlet twardown-org %
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
       - name: Lint Markdown
@@ -1331,15 +1309,15 @@ _****_
         with:
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: twardown-docs/.github/workflows/ci.yml
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sed -i '' -E "s/(markdownlint '\*\*\/\*\.md' --ignore node_modules)/\1 || true/" twardown-docs/.github/workflows/ci.yml
@@ -1350,17 +1328,10 @@ adam@Hamlet twardown-org %
 
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
+______________________________________________________________________
 
-
-
-
----
-
-
-
----
-
+______________________________________________________________________

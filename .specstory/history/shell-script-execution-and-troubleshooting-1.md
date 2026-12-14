@@ -4,9 +4,9 @@
 
 _**User**_
 
-Run `sh ./02-check.sh` then implement the TODO and then run `sh ./03-up.sh`. Fix whatever fails (making it more robust), retry. 
+Run `sh ./02-check.sh` then implement the TODO and then run `sh ./03-up.sh`. Fix whatever fails (making it more robust), retry.
 
----
+______________________________________________________________________
 
 _**Assistant**_
 
@@ -14,15 +14,15 @@ I'll help you with this. Let's go through it step by step.
 
 First, let's run the check script to see what we're dealing with:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./02-check.sh
 ```
 
-```
+````
 adam@Hamlet twardown-org % 
 │   │   ├── sys
 │   │   │   ├── __init__.data.json
@@ -1033,72 +1033,66 @@ python_version = "3.8"
 === Check Complete ===
 A detailed project tree has been saved to tree.txt
 
-```
+````
 
----
+______________________________________________________________________
 
-_****_
-
-
+_\*\*\*\*_
 
 Let me check the TODO file to see what needs to be implemented:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: TODO.md
 
----
+______________________________________________________________________
 
-_****_
-
-
+_\*\*\*\*_
 
 Let me also check the LOG.md to understand the project's progress:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: LOG.md
 
----
+______________________________________________________________________
 
-_****_
-
-
+_\*\*\*\*_
 
 Based on the check script output, TODO.md, and LOG.md, there are several issues that need to be addressed:
 
 1. JavaScript Package Issues:
+
    - Babel configuration issues with ECMAScript modules
    - ESLint warnings about unused variables
    - Formatting issues in multiple files
 
-2. Documentation Issues:
+1. Documentation Issues:
+
    - Multiple Markdown linting issues
    - Formatting inconsistencies
 
 Let's fix these issues one by one. First, let's fix the JavaScript package issues:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: twardown-js/babel.config.js
 
----
+______________________________________________________________________
 
-_****_
-
-
+_\*\*\*\*_
 
 Let's fix the Babel configuration issue by converting it to CommonJS format:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
 - export default {
@@ -1107,33 +1101,27 @@ _****_
           [
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
+_\*\*\*\*_
 
 Now let's check the test file to fix the unused variables:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: twardown-js/test/index.test.js
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
+_\*\*\*\*_
 
 Let's fix the test file by using the imported variables and improving the test:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
   import { twardownPlugin } from '../src/index.js'
@@ -1170,19 +1158,15 @@ _****_
   
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
+_\*\*\*\*_
 
 Now let's run the up script to see if our changes fixed the issues:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./03-up.sh
@@ -1217,17 +1201,15 @@ To https://github.com/twardoch/twardown-org.git
 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
+_\*\*\*\*_
 
 It seems we need to create the missing LOG.md and README.md files in the twardown-py directory. Let's do that:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
   ---
@@ -1291,19 +1273,15 @@ _****_
   ## TODO
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
+______________________________________________________________________
 
+_\*\*\*\*_
 
-
-
----
-
-_****_
-
-```diff
+````diff
   ---
   
 - # Twardown Python Extension
@@ -1382,67 +1360,117 @@ _****_
 + - [x] First task
 + - [ ] Second task
 + """)
-  ```
-  
-  ## Development
-+ 
-+ ### Setup
-  
+````
+
+## Development
+
+-
+- ### Setup
   1. Clone the repository:
      ```bash
      python -m venv .venv
--    source .venv/bin/activate  # Unix
-+    source .venv/bin/activate  # Linux/macOS
-     # or
-     .venv\Scripts\activate  # Windows
      ```
-  
-- 4. Run tests:
--    ```bash
--    python -m pytest
--    ```
-+ ### Testing
-+ 
-+ Run tests with pytest:
-+ 
-+ ```bash
-+ python -m pytest
-+ ```
-  
-+ Run tests with coverage:
-+ 
-+ ```bash
-+ python -m pytest --cov=twardown_py
-+ ```
-+ 
-+ ### Code Quality
-+ 
-+ Run type checking:
-+ 
-+ ```bash
-+ python -m mypy src
-+ ```
-+ 
-+ Run linting:
-+ 
-+ ```bash
-+ python -m ruff check src tests
-+ ```
-+ 
-+ Format code:
-+ 
-+ ```bash
-+ python -m ruff format src tests
-+ ```
-+ 
-  ## License
-  
+
+* source .venv/bin/activate # Unix
+
+- source .venv/bin/activate # Linux/macOS
+  # or
+  .venv\\Scripts\\activate # Windows
+  ```
+
+  ```
+
+* 4. Run tests:
+* ```bash
+  ```
+* python -m pytest
+* ```
+  ```
+
+- ### Testing
+
+-
+
+- Run tests with pytest:
+
+-
+
+- ```bash
+  ```
+
+- python -m pytest
+
+- ```
+
+  ```
+
+- Run tests with coverage:
+
+-
+
+- ```bash
+  ```
+
+- python -m pytest --cov=twardown_py
+
+- ```
+  ```
+
+-
+
+- ### Code Quality
+
+-
+
+- Run type checking:
+
+-
+
+- ```bash
+  ```
+
+- python -m mypy src
+
+- ```
+  ```
+
+-
+
+- Run linting:
+
+-
+
+- ```bash
+  ```
+
+- python -m ruff check src tests
+
+- ```
+  ```
+
+-
+
+- Format code:
+
+-
+
+- ```bash
+  ```
+
+- python -m ruff format src tests
+
+- ```
+  ```
+
+- ## License
+
   ## Contributing
-  
-- Contributions are welcome! Please see our [Contributing Guide](../twardown-docs/dev/contributing.md) for details.
-+ Contributions are welcome! Please feel free to submit a Pull Request.
-  
-```
+
+* Contributions are welcome! Please see our [Contributing Guide](../twardown-docs/dev/contributing.md) for details.
+
+- Contributions are welcome! Please feel free to submit a Pull Request.
+
+````
 
 ---
 
@@ -1460,7 +1488,7 @@ _****_
 
 ```bash
 sh ./03-up.sh
-```
+````
 
 ```
 -e 2025-02-16 20:57:10 - 
@@ -1482,19 +1510,15 @@ Updating main repository...
 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
+_\*\*\*\*_
 
 It seems the files weren't created properly. Let's try to add them to the repository:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 cd twardown-py && git add LOG.md README.md && git commit -m "Add LOG.md and README.md" && git push && cd ..
@@ -1516,21 +1540,15 @@ To https://github.com/twardoch/twardown-py.git
 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
+_\*\*\*\*_
 
 Now let's run the up script again:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./03-up.sh
@@ -1556,19 +1574,15 @@ Updating main repository...
 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
+_\*\*\*\*_
 
 It seems there might be an issue with the submodule. Let's try to update the submodules:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 git submodule update --init --recursive && git submodule foreach git pull origin main
@@ -1579,21 +1593,15 @@ fatal: No url found for submodule path 'twardown-docs' in .gitmodules
 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
+_\*\*\*\*_
 
 Ah, we need to set up the submodules properly. Let's create the .gitmodules file:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
 - 
@@ -1608,21 +1616,15 @@ _****_
 +     url = https://github.com/twardoch/twardown-py.git 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
+_\*\*\*\*_
 
 Now let's commit the .gitmodules file and update the submodules:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 git add .gitmodules && git commit -m "Add .gitmodules file" && git push && git submodule update --init --recursive && git submodule foreach git pull origin main
@@ -1669,23 +1671,15 @@ Fast-forward
 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
-
-
+_\*\*\*\*_
 
 Now let's run the up script again:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./03-up.sh
@@ -1711,21 +1705,15 @@ Updating main repository...
 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
+_\*\*\*\*_
 
 Let's check if the files are actually in the twardown-py directory:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 ls -la twardown-py/
@@ -1754,41 +1742,27 @@ drwxr-xr-x   5 adam  staff    160 Feb 16 20:04 tests
 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
-
-
+_\*\*\*\*_
 
 The files are there. Let's check the 03-up.sh script to see why it's not finding them:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 Read file: 03-up.sh
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
+_\*\*\*\*_
 
 I see the issue. The script is checking for the files but not properly handling submodules. Let's modify the script to handle submodules correctly:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
       local missing=0
@@ -1915,9 +1889,9 @@ _****_
   fi
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
           log_message "${RED}Error: $repo is not a git repository${NC}"
@@ -1934,23 +1908,15 @@ _****_
       local status
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
-
-
+_\*\*\*\*_
 
 Now let's run the up script again:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./03-up.sh
@@ -2030,26 +1996,20 @@ To https://github.com/twardoch/twardown-py.git
 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
+_\*\*\*\*_
 
 The script is working better now, but we still have some issues to fix:
 
 1. The CI check is failing because it's not waiting long enough for the CI to start
-2. We should handle the case where there's no CI status yet more gracefully
+1. We should handle the case where there's no CI status yet more gracefully
 
 Let's modify the script again:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
   REPO_OWNER="twardoch"
@@ -2087,23 +2047,15 @@ _****_
   
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
-
-
+_\*\*\*\*_
 
 Now let's run the up script again:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./03-up.sh
@@ -2165,23 +2117,15 @@ Updating main repository...
 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
-
-
+_\*\*\*\*_
 
 Now we need to create LOG.md for twardown-js:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```diff
 - 
@@ -2238,25 +2182,15 @@ _****_
 +    - Added proper Jest configuration 
 ```
 
----
+______________________________________________________________________
 
-_****_
-
-
-
-
-
-
-
-
-
-
+_\*\*\*\*_
 
 Now let's run the up script again:
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
 ```bash
 sh ./03-up.sh
@@ -2339,17 +2273,10 @@ To https://github.com/twardoch/twardown-js.git
 
 ```
 
----
+______________________________________________________________________
 
-_****_
+_\*\*\*\*_
 
+______________________________________________________________________
 
-
-
-
----
-
-
-
----
-
+______________________________________________________________________
